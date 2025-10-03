@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      alignment="CENTER" spacing="15">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+
+    <Label text="- Financial Application -" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+
+    <Label text="- Expenses -" style="-fx-font-weight: bold; -fx-font-size: 14px;" />
+
+    <ListView fx:id="expenseList" VBox.vgrow="ALWAYS" />
+
+    <HBox spacing="6.0" alignment="CENTER">
+        <Label text="Date: (yyyy-MM-dd) " minWidth="80"/>
+        <TextField fx:id="specificDate" promptText="2025-04-03"/>
+        <Button text="Search" onAction="#specificExpense" prefWidth="100"/>
+    </HBox>
+
+    <HBox spacing="6.0" alignment="CENTER">
+        <Button text="Daily" onAction="#renderExpensesByDay" prefWidth="120" />
+        <Button text="Weekly" onAction="#renderExpensesByWeek" prefWidth="120" />
+    </HBox>
+
+    <HBox spacing="6.0" alignment="CENTER">
+        <Button text="Monthly" onAction="#renderExpensesByMonth" prefWidth="120" />
+        <Button text="Yearly" onAction="#renderExpensesByYear" prefWidth="120" />
+    </HBox>
+
+
+    <Label fx:id="totalTransactions" text=""/>
+    <Label fx:id="totalExpensesLabel" text="" />
+
+    <Label fx:id="statusLabel" text="" />
+
+    <HBox spacing="6.0" alignment="CENTER">
+        <Button text="Main Menu" onAction="#changeToMainMenu" />
+    </HBox>
+
+</VBox>

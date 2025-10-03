@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane fx:id="mainContainer"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.financialapplication.Controllers.ApplicationController">
+
+    <center>
+        <VBox fx:id="menuContainer" alignment="CENTER" spacing="15.0" >
+
+            <padding>
+                <Insets bottom="15.0" left="20.0" right="20.0" top="15.0"/>
+            </padding>
+
+            <Label text="- Financial Application -" style="-fx-font-weight: bold; -fx-font-size: 16px;"/>
+
+            <Label fx:id="loadFileStatus"  />
+
+            <Button text="Add Transaction" onAction="#changeToAddTransactionView" prefWidth="180" />
+            <Button text="Delete Transaction" onAction="#changeToDeleteTransactionView" prefWidth="180" />
+            <Button text="See Balance" onAction="#changeToSeeBalanceView" prefWidth="180" />
+            <Button text="Display Expenses" onAction="#changeToDisplayExpensesView" prefWidth="180" />
+            <Button text="Display Incomes" onAction="#changeToDisplayIncomesView" prefWidth="180" />
+            <Button text="All Transactions" onAction="#changeToDisplayAllTransactions" prefWidth="180" />
+            <Button text="Exit Application" onAction="#exitApplication" prefWidth="180" />
+        </VBox>
+    </center>
+
+</BorderPane>
+
+
